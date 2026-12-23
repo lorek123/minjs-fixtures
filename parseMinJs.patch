@@ -1,0 +1,27 @@
+diff --git a/lib/ecosystems/parsers-js.js b/lib/ecosystems/parsers-js.js
+index 1683014c4..e2112f74b 100644
+--- a/lib/ecosystems/parsers-js.js
++++ b/lib/ecosystems/parsers-js.js
+@@ -6108,12 +6108,17 @@ export async function parseMinJs(minJsFile) {
+             .replace("/*!", "")
+             .replace("  * ", "")
+             .trim();
+-          const tmpB = pkgNameVer.includes(" - ")
+-            ? pkgNameVer.split(" - ")
+-            : pkgNameVer.split(" ");
+-          if (tmpB && tmpB.length > 1) {
++          // The name is what comes before the first version number, so a banner
++          // without one ("This file is auto-generated") names no package.
++          const words = pkgNameVer.split(/\s+/).filter((w) => w !== "-");
++          const versionAt = words.findIndex((w) => /^v?\d+(\.\d+)+/.test(w));
++          const nameWords = words.slice(0, Math.max(versionAt, 0));
++          // "@name x @version 1.0" is a list of tags, not a name.
++          const hasTag = versionAt > 1 && nameWords.some((w) => w[0] === "@");
++          const tmpB = [nameWords.join("-"), words[versionAt]];
++          if (versionAt > 0 && !hasTag) {
+             // Fix #223 - lowercase parsed package name
+-            const name = tmpB[0].replace(/ /g, "-").trim().toLowerCase();
++            const name = tmpB[0].toLowerCase();
+             if (name === "@license" || name === "license") {
+               return;
+             }

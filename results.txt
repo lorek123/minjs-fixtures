@@ -1,0 +1,167 @@
+
+missed, version is in the banner: 73
+  pkg:npm/%40fancyapps/fancybox@3.5.7
+  pkg:npm/%40popperjs/core@2.11.8
+  pkg:npm/accounting@0.4.1
+  pkg:npm/admin-lte@3.2.0
+  pkg:npm/angular-route@1.8.3
+  pkg:npm/angular-sanitize@1.8.3
+  pkg:npm/angular@1.8.3
+  pkg:npm/animejs@3.2.2
+  pkg:npm/axios@0.21.1
+  pkg:npm/backbone@1.6.0
+  pkg:npm/bootstrap-colorpicker@3.4.0
+  pkg:npm/bootstrap-datepicker@1.10.1
+  pkg:npm/bootstrap-select@1.13.18
+  pkg:npm/bootstrap-slider@11.0.2
+  pkg:npm/bootstrap-tagsinput@0.7.1
+  pkg:npm/bootstrap@3.4.1
+  pkg:npm/bxslider@4.2.17
+  pkg:npm/chart.js@2.9.4
+  pkg:npm/chart.js@3.9.1
+  pkg:npm/cleave.js@1.6.0
+  pkg:npm/clipboard@2.0.11
+  pkg:npm/cropper@4.1.0
+  pkg:npm/cropperjs@1.6.2
+  pkg:npm/d3@5.16.0
+  pkg:npm/d3@7.9.0
+  pkg:npm/dompurify@2.3.3
+  pkg:npm/dompurify@3.1.5
+  pkg:npm/easymde@2.18.0
+  pkg:npm/flatpickr@4.6.13
+  pkg:npm/fullcalendar@3.10.5
+  pkg:npm/fullcalendar@6.1.13
+  pkg:npm/gsap@3.12.5
+  pkg:npm/handlebars@4.7.8
+  pkg:npm/holderjs@2.9.9
+  pkg:npm/html2canvas@1.4.1
+  pkg:npm/html5shiv@3.7.3
+  pkg:npm/imagesloaded@5.0.0
+  pkg:npm/inputmask@5.0.9
+  pkg:npm/interactjs@1.10.27
+  pkg:npm/intro.js@7.2.0
+  pkg:npm/ion-rangeslider@2.3.1
+  pkg:npm/isotope-layout@3.0.6
+  pkg:npm/jquery-form@4.6.1
+  pkg:npm/jquery-match-height@0.7.2
+  pkg:npm/jquery-mousewheel@3.2.2
+  pkg:npm/jquery.terminal@2.42.0
+  pkg:npm/jszip@3.10.1
+  pkg:npm/lightbox2@2.11.4
+  pkg:npm/marked@4.3.0
+  pkg:npm/masonry-layout@4.2.2
+  pkg:npm/materialize-css@1.0.0
+  pkg:npm/metismenu@3.0.7
+  pkg:npm/numeral@2.0.6
+  pkg:npm/owl.carousel@2.3.4
+  pkg:npm/pace-js@1.2.4
+  pkg:npm/quill@1.3.7
+  pkg:npm/react-dom@16.14.0
+  pkg:npm/react@16.14.0
+  pkg:npm/scrollreveal@4.0.9
+  pkg:npm/semantic-ui-css@2.5.0
+  pkg:npm/simplebar@6.2.7
+  pkg:npm/simplemde@1.11.2
+  pkg:npm/socket.io-client@4.7.5
+  pkg:npm/sweetalert2@11.10.8
+  pkg:npm/swiper@11.1.4
+  pkg:npm/tinymce@5.10.9
+  pkg:npm/typeahead.js@0.11.1
+  pkg:npm/uikit@3.21.5
+  pkg:npm/underscore@1.13.6
+  pkg:npm/video.js@8.10.0
+  pkg:npm/vue@2.7.16
+  pkg:npm/vuex@3.6.2
+  pkg:npm/waypoints@4.0.1
+
+missed, version is not in the banner: 35
+  pkg:npm/alpinejs@3.14.0
+  pkg:npm/axios@1.7.2
+  pkg:npm/bloodhound-js@1.2.3
+  pkg:npm/corejs-typeahead@1.3.4
+  pkg:npm/date-fns@3.6.0
+  pkg:npm/dayjs@1.11.11
+  pkg:npm/dragula@3.7.3
+  pkg:npm/dropzone@5.9.3
+  pkg:npm/echarts@5.5.0
+  pkg:npm/ejs@3.1.10
+  pkg:npm/es5-shim@4.6.7
+  pkg:npm/es6-shim@0.35.8
+  pkg:npm/file-saver@2.0.5
+  pkg:npm/foundation-sites@6.8.1
+  pkg:npm/htmx.org@1.9.12
+  pkg:npm/katex@0.16.10
+  pkg:npm/lodash@4.17.21
+  pkg:npm/luxon@3.4.4
+  pkg:npm/magnific-popup@1.2.0
+  pkg:npm/moment-timezone@0.5.45
+  pkg:npm/moment@2.29.4
+  pkg:npm/mustache@4.2.0
+  pkg:npm/nouislider@15.7.1
+  pkg:npm/parsleyjs@2.9.2
+  pkg:npm/pdfjs-dist@2.16.105
+  pkg:npm/perfect-scrollbar@1.5.5
+  pkg:npm/popper.js@1.16.1
+  pkg:npm/prop-types@15.8.1
+  pkg:npm/raphael@2.3.0
+  pkg:npm/redux@4.2.1
+  pkg:npm/slick-carousel@1.8.1
+  pkg:npm/sweetalert@2.1.2
+  pkg:npm/three@0.125.2
+  pkg:npm/tippy.js@6.3.7
+  pkg:npm/toastr@2.1.4
+
+wrong: 26
+  pkg:npm/bootstrap-table@1.22.4  got pkg:npm/bootstrap-table@An%20extended%20table%20to%20integration%20with%20some%20of%20the%20most%20widely%20used%20CSS%20frameworks.%20%28Supports%20Bootstrap%2C%20Semantic%20UI%2C%20Bulma%2C%20Material%20Design%2C%20Foundation%29
+  pkg:npm/datatables.net@1.13.11  got pkg:npm/datatables@1.13.11
+  pkg:npm/datatables.net@2.0.8  got pkg:npm/datatables@2.0.8
+  pkg:npm/fast-average-color@9.4.0  got pkg:npm/fast@Average
+  pkg:npm/formdata-polyfill@4.0.10  got pkg:npm/formdata-polyfill.@MIT
+  pkg:npm/hammerjs@2.0.8  got pkg:npm/hammer.js@2.0.7
+  pkg:npm/jquery-color@3.0.0  got pkg:npm/jquery@Color
+  pkg:npm/jquery-migrate@1.4.1  got pkg:npm/jquery@Migrate
+  pkg:npm/jquery-migrate@3.4.1  got pkg:npm/jquery@Migrate
+  pkg:npm/jquery-ui-dist@1.12.1  got pkg:npm/jquery-ui@1.12.1
+  pkg:npm/jquery-validation@1.19.5  got pkg:npm/jquery-validation-plugin@1.19.5
+  pkg:npm/jquery-validation@1.21.0  got pkg:npm/jquery-validation-plugin@1.21.0
+  pkg:npm/jspdf@2.5.1  got pkg:npm/redistributions@of, pkg:npm/redistributions@in, pkg:npm/neither@the
+  pkg:npm/lazysizes@5.3.2  got pkg:npm/lazysizes@5.3.2%20%2A%2F
+  pkg:npm/lozad@1.16.0  got pkg:npm/lozad.js@1.16.0
+  pkg:npm/mermaid@8.14.0  got pkg:npm/for@license
+  pkg:npm/nunjucks@3.2.4  got pkg:npm/browser@bundle
+  pkg:npm/picturefill@3.0.3  got pkg:npm/picturefill@3.0.2
+  pkg:npm/plotly.js-dist-min@2.32.0  got pkg:npm/for@license
+  pkg:npm/respond.js@1.4.2  got pkg:npm/respond.js@1.4.2:
+  pkg:npm/showdown@1.9.1  got pkg:npm/showdown-v-1.9.1@02-11-2019%20%2A%2F
+  pkg:npm/showdown@2.1.0  got pkg:npm/showdown-v-2.1.0@21-04-2022%20%2A%2F
+  pkg:npm/smartmenus@1.2.1  got pkg:npm/smartmenus-jquery-plugin@1.2.1
+  pkg:npm/sortablejs@1.15.2  got pkg:npm/sortable-1.15.2@MIT%20%7C%20git:%2F%2Fgithub.com%2FSortableJS%2FSortable.git%20%2A%2F
+  pkg:npm/vue-router@3.6.5  got pkg:npm/vue-router@3.6.5, pkg:npm/%28c%29@2022
+  pkg:npm/wowjs@1.1.3  got pkg:npm/wow@1.1.2
+
+right: 13
+  pkg:npm/bootstrap@4.6.2
+  pkg:npm/bootstrap@5.3.3
+  pkg:npm/jquery-ui@1.13.3
+  pkg:npm/jquery@1.12.4
+  pkg:npm/jquery@2.2.4
+  pkg:npm/jquery@3.7.1
+  pkg:npm/js-cookie@3.0.5
+  pkg:npm/jstree@3.3.16
+  pkg:npm/markdown-it@14.1.0
+  pkg:npm/photoswipe@4.1.3
+  pkg:npm/select2@4.0.13
+  pkg:npm/shepherd.js@11.2.0
+  pkg:npm/summernote@0.8.20
+
+false, banner names no package: 2
+  pkg:npm/for@license
+  pkg:npm/this@file
+
+ {
+  'missed, version is in the banner': 73,
+  'missed, version is not in the banner': 35,
+  wrong: 26,
+  right: 13,
+  'false, banner names no package': 2
+}
